@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:44:30+09:00",
+  "generatedAt": "2026-12-06T11:00:05+09:00",
   "members": {
     "abe-masayoshi": {
       "lastPostDate": "2026-11-17",
@@ -6619,8 +6619,14 @@
       "posts": []
     },
     "kikuchi-shinobu": {
-      "lastPostDate": "2026-12-01",
+      "lastPostDate": "2026-12-05",
       "posts": [
+        {
+          "date": "2026-12-05",
+          "platform": "website",
+          "title": "女性防火推進大会",
+          "url": "https://www.komei.or.jp/km/natori-kikuchi-shinobu/2026/12/05/%e5%a5%b3%e6%80%a7%e9%98%b2%e7%81%ab%e6%8e%a8%e9%80%b2%e5%a4%a7%e4%bc%9a-2/"
+        },
         {
           "date": "2026-12-01",
           "platform": "website",
