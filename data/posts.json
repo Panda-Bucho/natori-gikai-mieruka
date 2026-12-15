@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:18:05+09:00",
+  "generatedAt": "2026-12-16T00:12:34+09:00",
   "members": {
     "abe-masayoshi": {
       "lastPostDate": "2026-11-17",
@@ -10916,5 +10916,21 @@
       "posts": []
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "memberId": "abe-masayoshi",
+      "feedUrl": "https://www.komei.or.jp/km/natori-abe-masayoshi/feed/",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.komei.or.jp/km/natori-abe-masayoshi/feed/"
+    },
+    {
+      "memberId": "sugawara-kazuko",
+      "feedUrl": "https://www.komei.or.jp/km/natori-sugawara-kazuko/feed/",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.komei.or.jp/km/natori-sugawara-kazuko/feed/"
+    },
+    {
+      "memberId": "kikuchi-shinobu",
+      "feedUrl": "https://www.komei.or.jp/km/natori-kikuchi-shinobu/feed/",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.komei.or.jp/km/natori-kikuchi-shinobu/feed/"
+    }
+  ]
 }
