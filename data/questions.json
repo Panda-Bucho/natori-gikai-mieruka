@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:13:08+09:00",
+  "generatedAt": "2026-12-16T18:24:27+09:00",
   "source": "名取市議会映像配信 https://natori-city.stream.jfit.co.jp/ / 名取市議会会議録検索システム https://www.city.natori.miyagi.dbsr.jp/index.php/100000",
   "members": {
     "abe-masayoshi": [
@@ -114,6 +114,14 @@
       }
     ],
     "konno-shinsuke": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-10",
+        "topics": [
+          "道路・公園等維持管理の一元化について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1101"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-07",
@@ -241,6 +249,14 @@
       }
     ],
     "sato-shigeki": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-11",
+        "topics": [
+          "閖上地区への内科病院等誘致の推進について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1105"
+      },
       {
         "assembly": "令和8年第4回定例会",
         "date": "2026-06-15",
@@ -461,6 +477,15 @@
     ],
     "nikaido-mitsuru": [
       {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-11",
+        "topics": [
+          "入札制度の公平性の確保について",
+          "リチウムイオン電池を含んだごみの適正回収と資源循環の推進について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1104"
+      },
+      {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-07",
         "topics": [
@@ -566,6 +591,15 @@
       }
     ],
     "sasamori-nami": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-10",
+        "topics": [
+          "ボランティア活動の促進と参加しやすい環境づくりについて",
+          "名取市健康増進計画における糖尿病予防及び重症化予防対策について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1103"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-09",
@@ -979,6 +1013,15 @@
     ],
     "itabashi-miho": [
       {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-11",
+        "topics": [
+          "郵便局との連携によるマイナンバーカード関連サービスの利用促進について",
+          "高舘公民館と児童センターの改築について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1106"
+      },
+      {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-09",
         "topics": [
@@ -1302,6 +1345,16 @@
       }
     ],
     "sugawara-kazuko": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-10",
+        "topics": [
+          "アンダーパスの冠水時安全対策について",
+          "エレベーターの閉じ込め対策について",
+          "産後ケアについて"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1102"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-07",
@@ -2341,6 +2394,15 @@
     ],
     "chonan-yoshihiko": [
       {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-11",
+        "topics": [
+          "市道街路樹の維持管理について",
+          "戦没者慰霊碑について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1107"
+      },
+      {
         "assembly": "令和8年第4回定例会",
         "date": "2026-06-12",
         "topics": [
@@ -2783,6 +2845,15 @@
       }
     ],
     "onodera-miho": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-10",
+        "topics": [
+          "カスタマーハラスメント防止策について",
+          "定員管理計画について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1100"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-08",
@@ -3787,5 +3858,16 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "date": "2026-12-10",
+      "source": "minutes",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.city.natori.miyagi.dbsr.jp/index.php/100000?QueryType=New&Template=List&Cabinet=1&TermStart=2026-12-10&TermEnd=2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "minutes",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.city.natori.miyagi.dbsr.jp/index.php/100000?QueryType=New&Template=List&Cabinet=1&TermStart=2026-12-11&TermEnd=2026-12-11"
+    }
+  ]
 }
