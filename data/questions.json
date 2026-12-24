@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-23T09:57:50+09:00",
+  "generatedAt": "2026-12-24T10:05:03+09:00",
   "source": "名取市議会映像配信 https://natori-city.stream.jfit.co.jp/ / 名取市議会会議録検索システム https://www.city.natori.miyagi.dbsr.jp/index.php/100000",
   "members": {
     "abe-masayoshi": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-14",
+        "topics": [
+          "障がい者の就労支援について",
+          "動物愛護の推進について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1110"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-08",
@@ -181,6 +190,14 @@
       }
     ],
     "sato-sayaka": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-15",
+        "topics": [
+          "特定健康診査の受診率向上について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1114"
+      },
       {
         "assembly": "令和8年第4回定例会",
         "date": "2026-06-11",
@@ -376,6 +393,14 @@
       }
     ],
     "terashima-masako": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-15",
+        "topics": [
+          "障がいのある人の余暇活動と地域参加について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1113"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-09",
@@ -867,6 +892,15 @@
     ],
     "chiba-eiko": [
       {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-14",
+        "topics": [
+          "学校施設開放について",
+          "学校部活動地域展開について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1111"
+      },
+      {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-08",
         "topics": [
@@ -1194,6 +1228,15 @@
       }
     ],
     "oizumi-noriko": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-14",
+        "topics": [
+          "粗大ごみの代行運搬の利便性向上について",
+          "老人クラブ活動への支援策について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1108"
+      },
       {
         "assembly": "令和8年第4回定例会",
         "date": "2026-06-12",
@@ -1731,6 +1774,15 @@
       }
     ],
     "yoshida-ryo": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-14",
+        "topics": [
+          "音楽による中学生の世代間・学校間交流について",
+          "区長制度の在り方について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1109"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-08",
@@ -2534,6 +2586,15 @@
       }
     ],
     "kikuchi-shinobu": [
+      {
+        "assembly": "令和8年第6回定例会",
+        "date": "2026-12-15",
+        "topics": [
+          "ひきこもり支援について",
+          "病気やけがで入院中や不登校の児童生徒への支援について"
+        ],
+        "url": "https://natori-city.stream.jfit.co.jp/?tpl=play_vod&inquiry_id=1112"
+      },
       {
         "assembly": "令和8年第5回定例会",
         "date": "2026-09-07",
@@ -3868,6 +3929,16 @@
       "date": "2026-12-11",
       "source": "minutes",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.city.natori.miyagi.dbsr.jp/index.php/100000?QueryType=New&Template=List&Cabinet=1&TermStart=2026-12-11&TermEnd=2026-12-11"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "minutes",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.city.natori.miyagi.dbsr.jp/index.php/100000?QueryType=New&Template=List&Cabinet=1&TermStart=2026-12-14&TermEnd=2026-12-14"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "minutes",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.city.natori.miyagi.dbsr.jp/index.php/100000?QueryType=New&Template=List&Cabinet=1&TermStart=2026-12-15&TermEnd=2026-12-15"
     }
   ]
 }
